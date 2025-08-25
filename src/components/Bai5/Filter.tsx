@@ -5,9 +5,9 @@ export default class Filter extends Component {
     return (
       <div style={{
         display: 'flex',
-        justifyContent: 'space-between',
+        justifyContent: 'flex-end',
         alignItems: 'center',
-        gap: '16px',
+        gap: '12px',
         marginBottom: '24px'
       }}>
         <select style={{
@@ -24,8 +24,7 @@ export default class Filter extends Component {
           type="text"
           placeholder="Tìm kiếm tên khoa theo tên hoặc email..."
           style={{
-            flex: 1,
-            maxWidth: '400px',
+            width: '400px',
             padding: '8px 12px',
             border: '1px solid #d1d5db',
             borderRadius: '8px',
